@@ -1,8 +1,6 @@
 # Starter Prompt Code-Block Integrity
 
-Every copy-paste artifact delivered to the user - starter prompts, multi-line scripts, copy-paste templates - MUST render as ONE intact fenced code block in the conversation. Never two. Never three. Never with mid-prompt seams where the outer fence broke.
-
-This is a non-negotiable rendering rule.
+Everything the user is meant to copy and paste (a starter prompt, a script of several lines, a template) renders as one intact fenced code block. A block that breaks in the middle is copied in pieces, and the pieces lose their headings.
 
 ## The bug this prevents
 
