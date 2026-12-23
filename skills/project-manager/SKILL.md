@@ -77,9 +77,7 @@ If you're on a different feature branch from a parallel project - STOP. This is 
 
 ### Step 4: Design or resume
 
-> **MANDATORY GUARD - do not skip.**
->
-> Brainstorming is required UNLESS a saved plan already exists at `projects/<slug>/plan.md`. The existence of an origin brief, a starter prompt, a status field, or a "Session N" framing is **not** sufficient. Only a saved plan file authorizes a resume.
+Brainstorm first, unless a saved plan exists at `projects/<slug>/plan.md`. Only that file lets a session resume: an origin brief, a starter prompt, a status field or a "Session N" title does not hold the decisions a plan holds.
 
 **No saved plan exists (new project):**
 
