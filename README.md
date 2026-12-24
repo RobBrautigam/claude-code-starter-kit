@@ -16,12 +16,11 @@ You need Git to clone the kit, and Python 3.9 or newer to run the installer belo
 git clone https://github.com/RobBrautigam/claude-code-starter-kit.git
 cd claude-code-starter-kit
 
-python scripts/install.py --dry-run    # see exactly what would be copied; writes nothing
-python scripts/install.py              # copy the skills and rules into ~/.claude
-python scripts/install.py --with-hooks # optional: also copy the command guard and print its settings
+python3 scripts/install.py --dry-run
+python3 scripts/install.py
 ```
 
-Use `python3` if that is what your system calls Python. The installer:
+On Windows, type `python` wherever this page says `python3`. The `--dry-run` line shows exactly what would be copied and writes nothing; the next one copies the skills and rules into `~/.claude`. To also copy the command guard and print its settings, run `python3 scripts/install.py --with-hooks`. The installer:
 
 - copies every skill to `~/.claude/skills/` and every rule to `~/.claude/rules/`;
 - leaves a file you already have and changed alone ("kept yours"), unless you pass `--force`, which first saves your copy as `<file>.bak-<timestamp>`;
@@ -30,7 +29,7 @@ Use `python3` if that is what your system calls Python. The installer:
 
 Then restart Claude Code (or start a fresh conversation) so the rules load and the skills register. Open `~/.claude/CLAUDE.md` and fill in the placeholders.
 
-To check the kit itself on your machine: `python -m unittest discover -s tests` (standard library only; under two minutes, most of it the git hook tests).
+To check the kit itself on your machine: `python3 -m unittest discover -s tests` (standard library only; under two minutes, most of it the git hook tests).
 
 ### Or let your agent install it
 
@@ -73,7 +72,7 @@ For the deep onboarding doc with more context, see [INSTRUCTIONS.md](./INSTRUCTI
 - **Five new rules:** [verify-before-done](./rules/verify-before-done.md), [research-first](./rules/research-first.md), [process-hygiene](./rules/process-hygiene.md), [public-repos](./rules/public-repos.md) and [agent-fleet-cost](./rules/agent-fleet-cost.md).
 - **Refreshed rules:** communication-style (four laws and an action-first shape), no-bash-heredocs (the backslash hazard), pushback-on-request (push back unprompted; settled decisions are looked up), git-conventions and development-workflow.
 - **The research skill now uses free sources first;** the Perplexity key is optional.
-- **Tests and CI:** `python -m unittest discover -s tests`, run on Linux and Windows by GitHub Actions on every pull request and every push to `main`.
+- **Tests and CI:** `python3 -m unittest discover -s tests`, run on Linux and Windows by GitHub Actions on every pull request and every push to `main`.
 
 Full list: [CHANGELOG.md](./CHANGELOG.md).
 
@@ -332,7 +331,7 @@ claude-code-starter-kit/
 │   └── git/
 │       ├── commit-msg        ← no AI attribution trailers
 │       └── public_repo_guard.py ← pre-push denylist check for public repositories
-├── tests/                    ← python -m unittest discover -s tests
+├── tests/                    ← python3 -m unittest discover -s tests
 ├── templates/
 │   └── repo-CLAUDE.md        ← per-repo CLAUDE.md template
 ├── skills/                   ← 14 skills, each in its own folder with SKILL.md
